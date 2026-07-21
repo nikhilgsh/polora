@@ -1,0 +1,23 @@
+[build-system]
+requires = ["setuptools>=64"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "polora"
+dynamic = ["version"]
+description = "PoLoRA — a drop-in curvature-whitened spectral optimizer for LoRA fine-tuning."
+readme = "README.md"
+requires-python = ">=3.9"
+license = { text = "Apache-2.0" }
+# The optimizer itself is torch-only. The training pipeline (train.py /
+# prepare_data.py) needs transformers + peft + datasets — see requirements.txt.
+dependencies = ["torch>=2.2"]
+
+[project.urls]
+Homepage = "https://github.com/nikhilgsh/polora"
+
+[tool.setuptools]
+packages = ["polora"]
+
+[tool.setuptools.dynamic]
+version = {attr = "polora.__version__"}

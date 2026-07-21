@@ -1,0 +1,22 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.eggs/
+build/
+dist/
+.pytest_cache/
+.ipynb_checkpoints/
+
+# Data caches — users build these via prepare_data.py (not committed).
+data/
+*.arrow
+
+# Runs / logs
+*.log
+logs/
+wandb/
+outputs/
+
+# Editor / IDE
+.vscode/

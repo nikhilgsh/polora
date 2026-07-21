@@ -1,0 +1,16 @@
+{
+  "model_name": "meta-llama/Llama-3.2-1B",
+  "data_dir": "data/openmath_instruct_2_packed_seq2048_llama32",
+  "optimizer": "polora",
+  "lr": 0.01,
+  "lora_r": 32,
+  "lora_alpha": 32,
+  "max_seq_length": 2048,
+  "batch_size": 4,
+  "grad_accum_steps": 4,
+  "max_steps": 9000,
+  "eval_every": 250,
+  "seed": 0,
+  "bf16": true,
+  "compile": true
+}
